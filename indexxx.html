@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P. MURALI KRISHNA - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="grid-overlay"></div>
+    <div class="page-shell">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">PALLA MURALI KRISHNA</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-graphic" aria-hidden="true">
+                    <div class="graphic-card"></div>
+                    <div class="graphic-card secondary"></div>
+                    <div class="graphic-card tertiary"></div>
+                </div>
+                <div class="logo-3d">
+                    <div class="logo-cube">
+                        <div class="face front">M</div>
+                        <div class="face back">U</div>
+                        <div class="face right">R</div>
+                        <div class="face left">A</div>
+                        <div class="face top">L</div>
+                        <div class="face bottom">I</div>
+                    </div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title highlight bold" data-text="P.MURALI KRISHNA">P.MURALI KRISHNA</span>
+                </h1>
+                <p class="hero-subtitle">Aspiring Software Engineer • B.Tech CSE • Full Stack Developer</p>
+                <p class="hero-description">
+                    Computer Science student skilled in Python, Java, SQL, and web technologies. Passionate about building innovative solutions and contributing to organizational growth. Seeking a role to utilize technical skills in programming and development.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="openResumeModal()">
+                        <i class="fas fa-download"></i> Download Resume
+                    </button>
+                    <button class="btn-secondary" onclick="openContactModal()">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </button>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="profile-container-3d">
+                    <div class="profile-ring-outer"></div>
+                    <div class="profile-ring-middle"></div>
+                    <div class="profile-image-3d">
+                        <img src="murali-photo.jpg" alt="P. Murali Krishna">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <h2 class="profile-name">P.MURALI KRISHNA</h2>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="contact-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Contact Information</h2>
+                <button class="modal-close" onclick="closeContactModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:muralikrishnapalla0@gmail.com">muralikrishnapalla0@gmail.com</a>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <a href="tel:+919346044344">+91 9346044344</a>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Visakhapatnam, Andhra Pradesh, India</p>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <a href="https://linkedin.com/in/murali-krishna-palla-500b7836" target="_blank">murali-krishna-palla</a>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/pallamuralikrishna28" target="_blank">pallamuralikrishna28</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Modal -->
+    <div id="resumeModal" class="resume-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Resume</h2>
+                <div class="modal-actions">
+                    <a href="resume.pdf" download class="btn-download" title="Download Resume">
+                        <i class="fas fa-download"></i>
+                    </a>
+                    <button class="modal-close" onclick="closeResumeModal()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="modal-body resume-content">
+                <div class="resume-section">
+                    <h3 class="resume-heading">P. MURALI KRISHNA</h3>
+                    <p class="resume-subtitle">Aspiring Software Engineer | Full Stack Developer</p>
+                    <p>+91 9346044344 | muralikrishnapalla0@gmail.com | Visakhapatnam</p>
+                    <a href="https://github.com/pallamuralikrishna28" target="_blank">github.com/pallamuralikrishna28</a>
+                </div>
+
+                <div class="resume-section">
+                    <h4>OBJECTIVE</h4>
+                    <p>Seeking a challenging position to leverage technical expertise in Python, Java, SQL, and web technologies while contributing to organizational growth through innovative solutions and collaborative teamwork.</p>
+                </div>
+
+                <div class="resume-section">
+                    <h4>EDUCATION</h4>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <strong>B.Tech – Computer Science & Engineering</strong>
+                            <span>Pursuing | CGPA: 8.57</span>
+                        </div>
+                        <p>Raghu Engineering College, JNTU-GV</p>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <strong>Diploma – Computer Science Engineering</strong>
+                            <span>Completed | CGPA: 8.03</span>
+                        </div>
+                        <p>WISTM College</p>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <strong>SSC – Secondary School Certificate</strong>
+                            <span>Score: 87%</span>
+                        </div>
+                        <p>Government School, Sabbavaram</p>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h4>TECHNICAL SKILLS</h4>
+                    <div class="skills-list">
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">C</span>
+                        <span class="skill-badge">HTML</span>
+                        <span class="skill-badge">CSS</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">SQL & DBMS</span>
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h4>PROJECTS</h4>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <strong>E-Farming Platform</strong>
+                            <span>HTML, CSS, JavaScript, SQL</span>
+                        </div>
+                        <p>Built an online platform connecting farmers directly with consumers, cutting out intermediaries. Implemented product listing, order management, and buyer–seller communication features with a responsive UI.</p>
+                    </div>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <strong>Student Learning & Placement Management System</strong>
+                            <span>MERN Stack</span>
+                        </div>
+                        <p>Built a full-stack web app with secure role-based authentication, managing courses, assignments, job listings, and student profiles through REST APIs and a responsive React UI.</p>
+                    </div>
+                </div>
+
+                <div class="resume-section">
+                    <h4>CERTIFICATIONS</h4>
+                    <div class="skills-list">
+                        <span class="skill-badge">DataBase Management System - NPTEL</span>
+                        <span class="skill-badge">Python - Skillrack</span>
+                        <span class="skill-badge">Machine Learning Models - Novitech</span>
+                        <span class="skill-badge">Smart India Hackathon Participant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm P. Murali Krishna, a Computer Science student at Raghu Engineering College, JNTU-GV, pursuing B.Tech with a CGPA of 8.57. I'm a skilled developer proficient in Python, Java, SQL, and modern web technologies.
+                    </p>
+                    <p>
+                        My focus is on full-stack development, UI/UX design, and emerging technologies like AI/ML. I'm seeking a challenging position to leverage my technical expertise while contributing to organizational growth. Quick learner with strong teamwork skills demonstrated through hackathon participation.
+                    </p>
+                </div>
+                <div class="skills-container">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL & DBMS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech – Computer Science & Engineering</h3>
+                        <p class="timeline-date">Pursuing | CGPA: 8.57</p>
+                        <p>Raghu Engineering College, JNTU-GV</p>
+                        <p>Focused on Full-Stack Development and AI/ML</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Diploma – Computer Science Engineering</h3>
+                        <p class="timeline-date">Completed | CGPA: 8.03</p>
+                        <p>WISTM College</p>
+                        <p>Foundation in core programming and web technologies</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>SSC – Secondary School Certificate</h3>
+                        <p class="timeline-date">Completed | Score: 87%</p>
+                        <p>Government School, Sabbavaram</p>
+                        <p>Strong foundation in Science and Mathematics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training & Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Training & Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f70d504f0?w=150&h=150&fit=crop" alt="Database Management">
+                    </div>
+                    <div class="cert-content">
+                        <h3>DataBase Management System</h3>
+                        <p class="cert-provider">NPTEL</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=150&h=150&fit=crop" alt="Python Programming">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Python</h3>
+                        <p class="cert-provider">Skillrack</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=150&h=150&fit=crop" alt="Machine Learning">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Machine Learning Models</h3>
+                        <p class="cert-provider">Novitech • 30-day Certification</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=150&h=150&fit=crop" alt="Smart India Hackathon">
+                    </div>
+                    <div class="cert-content">
+                        <h3>Smart India Hackathon (SIH)</h3>
+                        <p class="cert-provider">Participant • Internal Round • WISTM College</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=400&h=250&fit=crop" alt="E-Farming Platform">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Farming Platform</h3>
+                        <p>Built an online platform connecting farmers directly with consumers, cutting out intermediaries. Implemented product listing, order management, and buyer–seller communication features with a responsive UI.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pallamuralikrishna28/student_learning" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop" alt="Student Learning Management">
+                    </div>
+                    <div class="project-content">
+                        <h3>Student Learning & Placement Management System</h3>
+                        <p>Built a full-stack web app with secure role-based authentication, managing courses, assignments, job listings, and student profiles through REST APIs and a responsive React UI.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology and game development.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>muralikrishnapalla0@gmail.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9346044344</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Visakhapatnam, Andhra Pradesh, India</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://linkedin.com/in/murali-krishna-palla-500b7836" target="_blank">linkedin.com/in/murali-krishna-palla-500b7836</a>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/pallamuralikrishna28" target="_blank">github.com/pallamuralikrishna28</a>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/pallamuralikrishna28" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/murali-krishna-palla-500b7836" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-forms">
+                    <!-- Contact Form -->
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send Message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    
+                    <!-- Feedback Form -->
+                    <form class="feedback-form" id="feedbackForm">
+                        <h3>Feedback</h3>
+                        <div class="form-group">
+                            <label>Rate your experience:</label>
+                            <div class="star-rating">
+                                <span class="star" data-rating="1">★</span>
+                                <span class="star" data-rating="2">★</span>
+                                <span class="star" data-rating="3">★</span>
+                                <span class="star" data-rating="4">★</span>
+                                <span class="star" data-rating="5">★</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="suggestions" name="suggestions" placeholder="Your suggestions..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-secondary">
+                            <i class="fas fa-star"></i> Submit Feedback
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>&copy; 2024 P. Murali Krishna. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <p>Built with passion and code ❤️</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Contact Modal Functions
+        function openContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Resume Modal Functions
+        function openResumeModal() {
+            const modal = document.getElementById('resumeModal');
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeResumeModal() {
+            const modal = document.getElementById('resumeModal');
+            modal.classList.remove('show');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modals when clicking outside
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactModal = document.getElementById('contactModal');
+            const resumeModal = document.getElementById('resumeModal');
+            
+            contactModal.addEventListener('click', function(event) {
+                if (event.target === contactModal) {
+                    closeContactModal();
+                }
+            });
+            
+            resumeModal.addEventListener('click', function(event) {
+                if (event.target === resumeModal) {
+                    closeResumeModal();
+                }
+            });
+        });
+
+        // Close modals on Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeContactModal();
+                closeResumeModal();
+            }
+        });
+    </script>
+
+    <script src="script.js"></script>
+    </div>
+</body>
+</html>
